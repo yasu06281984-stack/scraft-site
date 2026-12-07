@@ -1,4 +1,4 @@
-/* auto-generated: 2026-11-29T23:56:22.847Z / 728 products */
+/* auto-generated: 2026-12-07T00:07:37.648Z / 728 products */
 const SHOP_BASE = "https://www.frp-craft.shop";
 const MODELS = [
  {
