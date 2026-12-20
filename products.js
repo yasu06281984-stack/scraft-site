@@ -1,4 +1,4 @@
-/* auto-generated: 2026-12-14T07:36:24.974Z / 728 products */
+/* auto-generated: 2026-12-20T21:14:30.015Z / 728 products */
 const SHOP_BASE = "https://www.frp-craft.shop";
 const MODELS = [
  {
@@ -590,7 +590,7 @@ const PRODUCTS = [
   {"id":620,"name":"名もなきシリーズ　撥水シャンプー500ml 【名もなき】【GBR】","code":"20095-22","price":3993,"models":["ALL"],"cat":"chemical","img":"20221213_92db08.jpg"},
   {"id":619,"name":"名もなきシリーズ　水垢取り剤500ml 【名もなき】【GBR】","code":"20095-21","price":3993,"models":["ALL"],"cat":"chemical","img":"20221213_e3d70a.jpg"},
   {"id":618,"name":"名もなきシリーズ　鉄粉除去剤500ml 【名もなき】【GBR】","code":"20095-20","price":3993,"models":["ALL"],"cat":"chemical","img":"20221213_231fce.jpg","soldout":true},
-  {"id":611,"name":"S-CRAFT缶 エンジンオイル0w-30 【汎用】","code":"20107","price":11000,"models":["ALL"],"cat":"chemical","img":"20240405_653250.jpg"},
+  {"id":611,"name":"S-CRAFT缶 エンジンオイル0w-30 【汎用】","code":"20107","price":16500,"models":["ALL"],"cat":"chemical","img":"20240405_653250.jpg"},
   {"id":610,"name":"アイスワイヤー 【汎用】【ICE FUSE】","code":"IFIWHE-","price":14960,"models":["ALL"],"cat":"led","img":"20220821_9bfe30.jpg","soldout":true},
   {"id":609,"name":"6LED汎用フットランプ【汎用】【GT-DRY】【AXIS】","code":"al-foot-lamp-6led-4706","price":3930,"models":["ALL"],"cat":"led","img":"20220802_aa3098.jpg","soldout":true},
   {"id":608,"name":"LEDウィンカー付き ドアミラー【VN/VB】【GT-DRY】【AXIS】","code":"axis-mirror-to-mtype","price":17300,"models":["VN","VB"],"cat":"led","img":"20220802_c461ae.jpg","soldout":true},
